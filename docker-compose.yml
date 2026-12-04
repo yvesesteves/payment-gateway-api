@@ -1,0 +1,15 @@
+services:
+  api:
+    build: .
+    container_name: pagsmile-payment-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - DATABASE_URL=sqlite:///./data/payments.db
+    volumes:
+      - sqlite_data:/app/data
+
+volumes:
+  sqlite_data:
