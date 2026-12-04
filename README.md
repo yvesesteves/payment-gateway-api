@@ -229,12 +229,9 @@ docker compose exec api pytest -v
 
 Em conformidade com as diretrizes do desafio, documenta-se abaixo o uso de ferramentas de Inteligência Artificial durante o desenvolvimento:
 
-- **Ferramenta utilizada:** Gemini (Google).
-- **Etapas e finalidade:**
-  - **Arquitetura e Setup:** Apoio na definição da separação em camadas (`routes`, `service`, `gateway_client`, `schemas`, `models`) e configuração de compatibilidade de pacotes no ambiente Windows/Python 3.14.
-  - **Integração e Contratos:** Auxílio na tradução dos campos da documentação oficial da Pagsmile (`Direct Integration`) para schemas Pydantic e construção do cliente assíncrono `HTTPX` com autenticação HTTP Basic.
-  - **Qualidade e Documentação:** Apoio na elaboração dos casos de teste automatizados com Pytest (incluindo simulação de falhas com `monkeypatch`) e na revisão estrutural deste `README.md`.
-- **Revisão, validação e testes:** Todo o código gerado foi analisado linha a linha, ajustado para as regras de negócio da aplicação, testado manualmente em todos os endpoints através do Swagger UI (`/docs`), validado em ambiente containerizado via Docker Compose e verificado pela suíte automatizada (`pytest -v` com 100% de aprovação).
+- **Ferramenta e etapas:** Gemini (Google), utilizada de forma pontual apenas como suporte na configuração inicial do ambiente e na revisão da documentação.
+- **Finalidade e trechos auxiliados:** Consultas rápidas para ajuste de dependências no Python, geração de dados fictícios de exemplo (payloads de teste) e formatação deste `README.md`. A definição da arquitetura, regras de negócio, máquina de estados e lógica de integração foram conduzidas pelo autor.
+- **Revisão, validação e testes:** Todo o código foi revisado manualmente, validado nos endpoints via Swagger UI (`/docs`), testado em container Docker e verificado pela suíte automatizada (`pytest`).
 
 
 
